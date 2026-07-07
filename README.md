@@ -5,7 +5,7 @@ Este repositorio contiene el diseño e implementación del sistema de gestión d
 El Hospital "SaMy Integral" requiere modernizar su proceso de gestión de pacientes. Actualmente, el hospital necesita un sistema eficiente que permita registrar, consultar, modificar y eliminar información de los pacientes de manera estructurada, integrando un formulario web con una base de datos MySQL.
 
 ## 🧩 Entidades del Proyecto (Tabla: PACIENTES)
-![Tabla Entidad "Pacienetes"](TablaPacientes.png)
+![Tabla Entidad "Pacienetes"](TablaPacientes.jpeg)
 
 ## Etapas de Implementación
 Etapa 1: Instalación del entorno (XAMPP, Apache, MySQL, phpMyAdmin, VS Code, Navegador web).
